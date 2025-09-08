@@ -1,4 +1,4 @@
-// task3.js
+
 export function ageCalculator(year, month, day) {
   const today = new Date();
   let age = today.getFullYear() - Number(year);
